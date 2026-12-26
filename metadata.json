@@ -1,0 +1,6 @@
+{
+  "name": "HandFlow",
+  "description": "Local-first Windows hand gesture control utility with a dynamic MacBook-style notch, configurable profiles, app-aware shortcuts, gesture playground, and Stage 1 Python MediaPipe Tasks source bundle.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

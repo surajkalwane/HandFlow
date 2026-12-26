@@ -1,0 +1,33 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build artifacts
+build/
+dist/
+*.spec
+*.egg-info/
+
+# Local runtime state & privacy
+*.log
+settings.local.json
+*.mp4
+*.avi
+*.mov
+*.png
+*.jpg
+captures/
+
+# Secrets
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
